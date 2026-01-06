@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #ffffff;
+}
+
+header {
+    background: rgba(0,0,0,0.4);
+    padding: 18px;
+    text-align: center;
+}
+
+header a {
+    color: #00e5ff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+}
+
+header a:hover {
+    color: #ffffff;
+}
+
+.hero {
+    height: 65vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1200&q=60");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    border: 2px solid #00e5ff;
+    padding: 20px 35px;
+    border-radius: 50px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 25px;
+    background: rgba(0,0,0,0.45);
+    border-radius: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #00e5ff;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #18ffff;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0 22px;
+    border-radius: 8px;
+    border: none;
+}
+
+footer {
+    background: rgba(0,0,0,0.4);
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+
